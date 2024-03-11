@@ -18,7 +18,7 @@ git switch branch_name
 
 Далее, у вас должна быть установлена **docker**, чтобы запустить **docker-compose** файл. 
 
-### Запускаем для начала **docker-compose** файл, чтобы поднять базу данных.
+### Запускаем **docker-compose** файл.
 
 ```bash
 docker-compose -f docker-compose.yml up
